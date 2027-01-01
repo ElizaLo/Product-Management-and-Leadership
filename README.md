@@ -224,6 +224,7 @@ Examples of her day-to-day role as the VP of Product, including:
 
 - [5 Phases of Project Management – A Complete Breakdown](https://kissflow.com/project/five-phases-of-project-management/)
 - [4 Phases of the Project Management Lifecycle Explained](https://www.coursera.org/articles/project-management-lifecycle)
+- [Feedvote](https://feedvote.app) - Customer feedback boards, public roadmaps, and changelogs synced two-way with GitHub, Linear, and Jira.
 
 ## Project Initiation
 
